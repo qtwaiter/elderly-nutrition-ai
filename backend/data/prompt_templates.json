@@ -1,0 +1,88 @@
+{
+  "default_comprehensive": {
+    "id": "default_comprehensive",
+    "name": "综合营养分析（默认）",
+    "description": "完整的营养风险评估，包括高钠、高脂、高糖等全面分析",
+    "is_default": true,
+    "category": "comprehensive",
+    "system_prompt_type": "comprehensive",
+    "user_prompt_type": "standard",
+    "parameters": {
+      "focus_risks": [
+        "高钠",
+        "高脂",
+        "高糖",
+        "膳食纤维不足"
+      ],
+      "output_format": "full_report"
+    }
+  },
+  "default_hypertension": {
+    "id": "default_hypertension",
+    "name": "高血压专项分析",
+    "description": "重点关注钠盐摄入和心血管健康相关的营养风险",
+    "is_default": false,
+    "category": "specialized",
+    "system_prompt_type": "hypertension_focus",
+    "user_prompt_type": "standard",
+    "parameters": {
+      "focus_risks": [
+        "高钠",
+        "钾摄入不足",
+        "心血管风险"
+      ],
+      "output_format": "focused"
+    }
+  },
+  "default_diabetes": {
+    "id": "default_diabetes",
+    "name": "糖尿病专项分析",
+    "description": "重点关注血糖控制相关的营养风险",
+    "is_default": false,
+    "category": "specialized",
+    "system_prompt_type": "diabetes_focus",
+    "user_prompt_type": "standard",
+    "parameters": {
+      "focus_risks": [
+        "高糖",
+        "碳水化合物",
+        "膳食纤维"
+      ],
+      "output_format": "focused"
+    }
+  },
+  "default_malnutrition": {
+    "id": "default_malnutrition",
+    "name": "营养不良风险筛查",
+    "description": "重点关注老年人常见的蛋白质和微量元素不足问题",
+    "is_default": false,
+    "category": "specialized",
+    "system_prompt_type": "malnutrition_screening",
+    "user_prompt_type": "standard",
+    "parameters": {
+      "focus_risks": [
+        "蛋白质不足",
+        "维生素缺乏",
+        "能量摄入不足"
+      ],
+      "output_format": "screening"
+    }
+  },
+  "default_quick": {
+    "id": "default_quick",
+    "name": "快速评估",
+    "description": "简要的营养风险评估，适合日常快速检查",
+    "is_default": false,
+    "category": "quick",
+    "system_prompt_type": "comprehensive",
+    "user_prompt_type": "quick",
+    "parameters": {
+      "focus_risks": [
+        "高钠",
+        "高脂",
+        "高糖"
+      ],
+      "output_format": "summary"
+    }
+  }
+}

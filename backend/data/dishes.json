@@ -1,0 +1,6236 @@
+{
+  "categories": [
+    {
+      "id": "main",
+      "name": "主食类"
+    },
+    {
+      "id": "soup",
+      "name": "汤品类"
+    },
+    {
+      "id": "vegetable",
+      "name": "素菜类"
+    },
+    {
+      "id": "half_meat",
+      "name": "半荤类"
+    },
+    {
+      "id": "meat",
+      "name": "荤菜类"
+    },
+    {
+      "id": "set_meal",
+      "name": "员工餐套餐"
+    }
+  ],
+  "tags": [
+    {
+      "id": "recommended",
+      "name": "推荐",
+      "color": "success"
+    },
+    {
+      "id": "moderate",
+      "name": "适量",
+      "color": "warning"
+    },
+    {
+      "id": "limited",
+      "name": "限制",
+      "color": "danger"
+    },
+    {
+      "id": "not_recommended",
+      "name": "不建议",
+      "color": "info"
+    }
+  ],
+  "dishes": [
+    {
+      "name": "皮蛋瘦肉粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免；软糯易消化，适合老年人；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "炸虾饼",
+      "category": "main",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "小米粥",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "香菇豆腐丸子盖浇饭",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "玉米",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用。"
+    },
+    {
+      "name": "玉米馒头",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用。"
+    },
+    {
+      "name": "南瓜馒头",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "山药瘦肉粥",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；软糯易消化，适合老年人；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "香菇鸡肉丝盖浇饭",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "燕麦粥",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "豆腐干面条",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "煮鸡蛋",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "南瓜粥",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；软糯易消化，适合老年人；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "玉米莲藕蒸肉饼",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "扬州炒饭，紫菜蛋花汤",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "牛奶",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "奶制品；适合老年人日常食用。"
+    },
+    {
+      "name": "扬州炒饭        紫菜蛋花汤",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "鸡蛋饼",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "饺子，冬瓜虾皮汤",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；慢火炖煮，营养充分释放；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "豆浆",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供植物蛋白，为身体提供能量；适合老年人日常食用。"
+    },
+    {
+      "name": "桂花糕",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "小笼包",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "小米糕",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "蒸饺",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "地瓜粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "烧麦",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "黑米粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "发糕",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "月饼",
+      "category": "main",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "高油高糖；不建议食用。"
+    },
+    {
+      "name": "小地瓜",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "八宝粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "馄饨",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "蛋饺烩三鲜",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "番茄蛋花面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "千张包",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物和植物蛋白，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "白米饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "小菜",
+      "category": "main",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "钠超标；建议适量食用。"
+    },
+    {
+      "name": "荞麦馒头",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "肉包",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "稀饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "菜包",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "香酥脆卷",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "红豆薏米粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "馒头",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "粉蒸肉",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "水饺",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "温州拌面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "温州鱼饼",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "番茄炒蛋浇盖牛腩面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "什锦海鲜伴面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "番茄炒蛋盖浇饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "青田卷饼",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "茄子牛肉末盖浇饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "什锦海鲜拌面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "鸡胸肉滑蛋盖浇饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "海鲜面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "炒面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "梭子蟹炒年糕",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "小米海参粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "青田蛋面",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "煎荷包蛋",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "花生浆",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "粗粮馒头",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "紫薯包",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "水煮蛋",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "蒸肉饼",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "腊八粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "青田山粉饺",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "豆沙包",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "肉饼蛋",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "花卷",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "绿豆粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "菜肉大馄饨",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "油条",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "地瓜饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "青田麦饼",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；建议适量食用。"
+    },
+    {
+      "name": "红烧粉皮",
+      "category": "main",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "酸菜肥肠盖浇饭",
+      "category": "main",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "腌菜饼",
+      "category": "main",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "猪肚汤/盅",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "猪肝菠菜汤",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "冬瓜咸肉汤",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "老鸭猪肚汤/份",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "莲子山药猪肚汤",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "榨菜肉丝汤",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "榨菜蛋花汤",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "猪肝汤",
+      "category": "soup",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "鸭子山药汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "排骨萝卜汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "冬瓜排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "山药排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "紫菜肉丝汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "土豆排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "豆腐肉沫汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "粉丝肉沫豆腐汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "紫菜蛋花汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "冬瓜肉片汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "清炖冬瓜排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "清炖萝卜排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "虾皮冬瓜汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "萝卜丝肉沫汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "肉丝豆腐汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "鲫鱼豆腐汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "丝瓜肉丸汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "排骨山药汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "海带排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "胡萝卜山药排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "冬瓜肉圆汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "萝卜排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "玉米排骨汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "番茄豆腐汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "山药乌鸡汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "清炖玉米排骨汤（一份）",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "丝瓜蛋汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "南瓜羹",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "菠菜鸡蛋汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "冬瓜海带汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "白菜豆腐汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "萝卜丝虾滑汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "平菇豆腐汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "养胃山药疙瘩汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "冬瓜蛤蜊汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "黄花菜肉丝汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "波菜鸡蛋汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "排骨玉米汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "山药芙蓉汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "玉米糊",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用。"
+    },
+    {
+      "name": "丝瓜鸡蛋汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "排骨玉米胡萝卜汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "排骨玉米葫芦汤",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "猪腰汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "竹荪鸽蛋汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "小米炖辽参/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "别直参炖牛腩/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "养生乌鸡汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "红豆汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "西洋参炖鸽子/只",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "鸽子汤/半只",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "排骨汤（1份）",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "养生羊肉汤/份",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "乌鸡汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "牛肉汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "猪心汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "铁皮枫斗老鸭煲/半只",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "西洋参炖鸽子/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "老鸭汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "滋补羊肉汤（小份）",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "精品鸽子汤（只）",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "老鸭煲/半只",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "滋补乌鸡汤/只",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "铁皮枫斗老鸭（1只）",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "铁皮枫斗炖老鸭/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "红枣银耳羹",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "海参羹",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "银耳百合羹",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "青田汤山粉饺",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "特色炒粉干     胡辣汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "绿豆百合汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "炒面，西红柿蛋汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "贝壳黄瓜汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "红枣银耳莲子汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "贝壳白玉菇汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "鱼丸汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "山粉糊",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "黄瓜三鲜汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "虫草花乌鸡汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "西红柿蛋汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "西湖牛肉羹",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用。"
+    },
+    {
+      "name": "黄瓜贝壳汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "三鲜汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "酸辣汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "菌菇肉片汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "羊肉汤/盅",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "菌菇肉丸汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "菌菇排骨汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "荷包蛋肉丸汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "黄豆猪脚汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "莲藕排骨汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "千张排骨汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "清汤肉圆",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "绿豆汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "番茄蛋花汤",
+      "category": "soup",
+      "tags": [
+        "moderate"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；建议适量食用；慢火炖煮，营养充分释放；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "鸡蛋羹，鸡胸肉，西兰花，吐司，胡萝卜，香菇菜",
+      "category": "soup",
+      "tags": [
+        "recommended"
+      ],
+      "description": "汤品易消化吸收，补充水分和营养；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "干锅萝卜片",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "干锅花菜",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "黄瓜炒香肠",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中。"
+    },
+    {
+      "name": "咸菜绿豆腐",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "咸肉蒸大白菜",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；蒸制做法，营养保留完整；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "干锅包菜",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "香肠沙拉",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "腊肉冬瓜",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "酸辣炒大白菜",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "皮蛋拌豆腐",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "干锅土豆",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "咸菜烧笋",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "糖醋藕",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "豆腐干炒榨菜丝",
+      "category": "vegetable",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "大白菜粉丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "炸豆腐肉丸",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "油豆腐包肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "麻婆豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "土豆茄子",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "清炒丝瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜泥黄豆芽",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "蒜泥冬瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "蒜泥青菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "胡萝卜土豆丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "蒜泥嫩南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "清炒土豆片",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "香菇鸭块",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "椒盐土豆片",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "蛋黄焗南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "清炒毛白菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "萝卜烧牛腩",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "香菇烧鸭",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "豆腐干炒芹菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "香菇菜油豆泡",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "椒盐土豆",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "白玉菇炒豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "红枣蒸老南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；蒸制做法，营养保留完整；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "大白菜肉皮泡",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "千页豆腐炒木耳",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "豆腐泡丸子",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "白萝卜炒三层肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "清蒸南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；清淡做法，保留食材原味；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "南瓜枸杞粥",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；软糯易消化，适合老年人；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "萝卜丝鸡杂",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "清炒白萝卜丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "茄汁豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "小炒土豆片",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "茄汁豆腐抱蛋",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "胡萝卜炒香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "南瓜煲",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "大白菜炒木耳",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "水芹菜炒香干",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "木耳花菜炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "脆皮豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "香菇炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "木耳炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "胡萝卜炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "白菜炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "蘑菇炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "萝卜片炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "土豆丝炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "豆芽炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "香菇水饺",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "青菜水饺",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "清炒冬瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "炒青菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "家常豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "葱油豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "丝瓜炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "金针菇豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "木耳仔鸡",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "清炒菠菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "绿豆芽炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "平菇炖豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "清炒黄豆芽",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜泥老南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "山药炒木耳",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "素炒小白菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "清炒嫩南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "清炒大白菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "炒绿豆芽",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "青豆玉米",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "木耳青菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "萝卜仔排",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "芹菜香干",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "素炒土豆丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "木耳大白菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "香菇青菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "木耳毛毛菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "三鲜花菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "雪菜豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "西兰花炒肉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "木耳炒腐竹",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "苦麻烧土豆",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "酸辣土豆丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "苦麻炒土豆",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "百合蒸南瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；蒸制做法，营养保留完整；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "油菜炒香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "胡罗卜炒三丁﹝莴笋.山药﹞",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "豆腐干炒韭菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "白灼菜心",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；清淡做法，保留食材原味。"
+    },
+    {
+      "name": "西兰花炒香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "香菇焖腿",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "笋丁南瓜卷",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "洋葱炒豆腐干",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "白罗卜炒香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "葱烧豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "黄瓜炒山药",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "蒜蓉西兰花",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "苦瓜炒鸡蛋",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "南瓜丝炒南瓜叶",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "丝瓜炒煎豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "胡萝卜炒西兰花",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "凉拌豆芽",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "凉拌豆腐丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "蒜蓉木耳菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "豆腐丸子烧香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "丝瓜炒香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "蔬菜沙拉",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "丝瓜炒豆泡",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "番茄豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "洋葱豆腐干",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "豆芽炒豆腐片",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "白萝卜炒香菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "白灼西兰花",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；清淡做法，保留食材原味。"
+    },
+    {
+      "name": "蘑菇",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "鹌鹑蛋烧白菜肉皮",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "双椒土豆丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "海带丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "蒜蓉香菇菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "韭菜炒鸡蛋",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "香菇炖老鸭",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；慢火炖煮，营养充分释放；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "大白菜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "农家豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "清炒胡萝卜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "豆芽粉丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "海带丝拌豆腐丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "鸭血豆腐",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "香菇肉拌面",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "海米冬瓜",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "花生拌木耳",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "清炒萝卜丝",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "煎豆腐炒蒜苗",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "大白菜炒豆腐泡",
+      "category": "vegetable",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "干豆角烧肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "空心菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "手撕包菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "雪菜毛豆",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "三色莴笋丝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜香鸭块",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "韭菜炒蛋",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "时蔬",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "腐竹烧肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "洋葱炒蛋",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "葱油芋艿",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "耗油油麦菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "凉伴黄瓜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "洋葱炒肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "花生拌腐竹",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "黄瓜炒肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "素炒毛毛菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "剁椒蒸豆腐",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；蒸制做法，营养保留完整；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "炒油麦菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜泥生菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "酱菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "炒苋菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜泥缸豆",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "雪菜素鸡",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜泥香蒿",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "减脂餐-牛腩烧西红柿",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "包菜炒粉丝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜苗炒鸡胸肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜苗炒猪耳朵",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "白玉菇炒豆干",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "清炒莴笋",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "冬菜炒香干",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "清炒包菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "粉丝娃娃菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "炒藕丝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "冬菜芋艿",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "腐竹烧牛腩",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "素炒西葫芦",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "清炒甘蓝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "荷塘月色",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "素炒莲藕",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "天蓬下凡",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "金玉满堂",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "包菜粉丝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒油桐菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "炒三丁",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "素炒芥菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "全家福",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒黄叶菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "西芹炒香干",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜蓉黄叶菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜蓉生菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "莴笋炒肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜泥白肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒芥菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "外婆菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜蓉娃娃菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "豆干茭白丝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "番茄炒包菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "耗油生菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜泥油麦菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒娃娃菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "清炒菜心",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "双色莴笋",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒黄瓜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "炒苦麻",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "豆角炒茄子",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "清炒矮脚菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜泥菜心",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜泥毛毛菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "蒜蓉油麦菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "卤素鸡",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "炸平菇",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "炒三丝",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "酸辣娃娃菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒胡瓜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜台回锅肉",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "清炒菜顶",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "清炒苋菜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "地三鲜",
+      "category": "vegetable",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "酱爆茄子",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量。"
+    },
+    {
+      "name": "干煸土豆丝",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量。"
+    },
+    {
+      "name": "红烧冬瓜",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧南瓜",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "红烧板栗南瓜",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "红烧茄子",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "爆炒胡萝卜",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "红烧豆腐",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "红烧萝卜",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "红烧贝贝南瓜",
+      "category": "vegetable",
+      "tags": [
+        "limited"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高盐，建议控制食用量；传统做法，口味浓郁；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "青椒皮蛋",
+      "category": "half_meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "荤素搭配，营养均衡；高油高脂或不易消化，老年人应尽量避免；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "香肠土豆",
+      "category": "half_meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "荤素搭配，营养均衡；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "菌菇炒火腿",
+      "category": "half_meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "荤素搭配，营养均衡；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中。"
+    },
+    {
+      "name": "平菇炒火腿",
+      "category": "half_meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "荤素搭配，营养均衡；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中。"
+    },
+    {
+      "name": "火腿片➕鸡蛋➕南瓜➕荷兰豆➕玉米➕丝瓜➕青菜➕山药",
+      "category": "half_meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "荤素搭配，营养均衡；高油高脂或不易消化，老年人应尽量避免；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "土豆片炒肉",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "丝瓜炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "肉沫蒸豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；蒸制做法，营养保留完整；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "泥鳅炖豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；慢火炖煮，营养充分释放；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "木耳炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "油豆腐烧肉丝",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "山药炒肉",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "虾仁豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "豆腐肉沫",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "豆腐干肉沫面",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "豆腐肉丝",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "千叶豆腐肉丝",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "青菜肉丝米线",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "木耳肉丝",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "豆腐肉片",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "木耳肉片",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "大葱炒肉片豆芽",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "青菜肉沫米线",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "木耳香干炒肉片",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "豆腐干肉沫",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "山药木耳肉丝",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "花菜木耳肉片",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "青菜肉丝面",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "青菜肉末",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "肉末豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "青菜肉沫",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "肉丝炒豆芽",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "肉沫香菇烧豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "鸡胸肉炒芹菜",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "莴笋炒鸡蛋",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "番茄炒鸡蛋",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "豆芽海带炒肉丝",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "芹菜炒牛肉",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中。"
+    },
+    {
+      "name": "青豆玉米肉粒",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用。"
+    },
+    {
+      "name": "鱼豆腐炒芹菜",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "芹菜烧大虾",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "文蛤蒸蛋",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；蒸制做法，营养保留完整；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "黄豆烧肉皮",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "黄瓜口磨炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "螺丝椒炒豆腐",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "春笋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "茭白炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "芥蓝炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "菜梗炒肉皮",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "素三鲜",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "家烧番鸭",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "五花肉炒盘菜",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "苦瓜炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "秋葵炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "香干回锅肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "莲藕片炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "平菇炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "竹笋炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "菜头炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "黄瓜炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "韭黄炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "青椒炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "西芹炒肉",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "酱三丁",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "西红柿炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "家烧本地鸡",
+      "category": "half_meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "荤素搭配，营养均衡；建议适量食用。"
+    },
+    {
+      "name": "香菇蒸肉片（鸡胸肉）",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；蒸制做法，营养保留完整；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "香菇焖鸡腿",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "明虾豆腐蔬菜碗",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "鸡蛋包豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "肉沫茄子豆腐",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "芹菜木耳炒蛋",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "小炒肉片     酸辣大白菜",
+      "category": "half_meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "烤鸡",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "减脂餐-猪肉香肠沙拉",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "红烧肉炖鹌鹑蛋",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "红烧肉丝日本豆腐",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "猪蹄炖黄豆",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "红烧肉烧鱼翔",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "京酱肉丝",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "红烧肉油豆腐",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "爆炒猪肝",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中。"
+    },
+    {
+      "name": "青椒炒猪肝",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中。"
+    },
+    {
+      "name": "红烧肉炖萝卜",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "红烧肉烧黄花菜",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧肉丸子",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧肉炖土豆",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "炸鸡排",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "糖醋里脊",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "红烧猪蹄",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧肉丝米豆腐",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "红烧肉丝豆腐",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "红烧肉",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "豇豆烧红烧肉",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "糖醋排骨（小份）",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "剁椒鱼块",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "猪肚老鸭煲",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "红烧肉（1份）",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；传统做法，口味浓郁。"
+    },
+    {
+      "name": "烤鸭",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "清蒸鲈鱼",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "清蒸勉鱼块",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "冬瓜肉沫",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "羊肉炖萝卜",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "山药炒肉片",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；家常做法，口感适中；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "清蒸多宝鱼",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "土豆烧鸡肉",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "老南瓜肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "南瓜肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "蛤蜊蒸蛋",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；蒸制做法，营养保留完整；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "玉米仔排",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "西兰花肉末",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "白灼罗氏虾",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "清蒸肉沫",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味。"
+    },
+    {
+      "name": "清蒸黑鱼",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "小南瓜肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "海带烧肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "清炖鸭子",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "萝卜丝炒牛肉",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；家常做法，口感适中；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "青豆肉丝炖冬瓜",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "虾皮冬瓜",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "排骨炖冬瓜",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "土豆炖牛肉",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "冬瓜虾米",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "清蒸带鱼",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "冬瓜肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "土豆炖排骨",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "白灼大虾",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "土豆肉片",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "清蒸大虾",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "肉沫土豆丁",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "虾皮炒萝卜丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；家常做法，口感适中；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "排骨蒸山药",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；蒸制做法，营养保留完整；山药健脾益胃，适合老年人。"
+    },
+    {
+      "name": "香菇炖鸡",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放；菌菇类食材富含多糖和微量元素。"
+    },
+    {
+      "name": "清蒸小黄鱼",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "排骨炖萝卜",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "萝卜丝肉沫",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "冬瓜炖排骨",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "花菜肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "花菜肉沫",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "南瓜肉沫",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；南瓜富含胡萝卜素和膳食纤维。"
+    },
+    {
+      "name": "减脂餐-清蒸鲈鱼块",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "土豆肉末",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "玉米鸡丁",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "肉沫水蒸蛋",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；蒸制做法，营养保留完整；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "水蒸蛋",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；蒸制做法，营养保留完整；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "莲藕肉沫蒸蛋",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；蒸制做法，营养保留完整；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "海带排骨",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "肉末蒸蛋",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；蒸制做法，营养保留完整；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "西兰花肉丝",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用。"
+    },
+    {
+      "name": "排骨海带结",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；海藻类食材富含碘和膳食纤维。"
+    },
+    {
+      "name": "排骨萝卜",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "清蒸太阳鱼",
+      "category": "meat",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "蚂蚁上树",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "杏鲍菇炒肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "卤鸭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "香酥带鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "东坡肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "葱油鲳鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "汪刺鱼蒸梅干菜",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "豉汁里脊肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "鱼香肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "金针菇肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "肉沫茄子",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "黄焖鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "走油肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "笋烧鸭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "黑椒牛仔骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "木须肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "海鲜菇肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "啤酒鸭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "回锅肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "蒸鲈鱼块",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "铁皮枫斗炖羊肉/盅",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "家烧小黄鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "家烧田鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "酸菜鱼（小份）",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "蒜苗炒肉丝（1份）",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "肉丝炒蛋",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "茄子肉末",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "水煮肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "葱油虾",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "农家小炒肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "宫爆鸡丁",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "梅干菜扣肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "西葫芦肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "蜜汁肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "香干肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "油爆虾",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "黑椒牛柳",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "苦瓜炒肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "酸菜鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "缸豆炒肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "白切鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "蒸瘦肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "水煮虾",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "炒鸡胸肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "小炒鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "蒜蓉虾",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "千张肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "腐竹炒肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "家烧乌骨鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "罗卜烧排骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "排骨莲藕",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "香煎带鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "排骨芋子",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "青田跑蹄肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "塔菜炒肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "绍三鲜",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "笋干烧肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "葱爆羊肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "青椒炒牛肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "洋葱炒牛肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "酱汁肉丸",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "手撕鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "鲍鱼炒杏鲍菇",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "排骨芋头饭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "虾仁芙蓉蛋",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "滋补乌鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "莴笋肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "小炒肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "大块肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "西葫芦炒虾仁",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "板栗烧肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "盐焗鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "虫草花蒸鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "滋补番鸭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "茭白青椒炒目鱼条",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "子排炖鲍鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；慢火炖煮，营养充分释放；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "葱油多宝鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "卤牛肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "腐竹蒸排骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "青红椒炒肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "水煮鱼片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "洋葱肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "黄豆排骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "牛肉粉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "鲜虾果蔬意面",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "黄豆炖猪脚",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "豆角肉沫",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "减脂餐-蒜香蒸排骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "毛芋排骨粥",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；软糯易消化，适合老年人。"
+    },
+    {
+      "name": "三色炒虾仁",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "葱油鱼片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "酸菜鱼片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "宫保鸡丁",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "什锦炒虾仁",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "蚕豆雪菜炒目鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "目鱼炒西芹",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "三鲜肉丸",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "芋艿烧排骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "排骨炖鲍鱼/盅",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；慢火炖煮，营养充分释放；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "冬菜肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "蒜苗肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "番茄炖牛腩",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "板栗烧鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "青椒肉沫",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "肉沫虎皮青椒",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "肉沫粉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "新奥尔良鸡中翅",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "卤鸡腿",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "芋艿烧肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "宫爆肉丁",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "葱油鸡腿",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "卤鸭腿",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "雪菜小黄鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "卤肉丸子",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "盐水鸭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "肉沫蒸金针菇",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "盐水鸡",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "干菜大排",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "别直参炖鱼胶/盅",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；慢火炖煮，营养充分释放；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "照烧猪排",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "彩椒炒肉片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "酱烧番鸭",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "菜干炒肉圆",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；家常做法，口感适中。"
+    },
+    {
+      "name": "照烧鸡排",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "番茄鱼片",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "葱油鱼块",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "酱蒸排骨",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；蒸制做法，营养保留完整。"
+    },
+    {
+      "name": "肉沫洋葱",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "韭黄香干肉丝",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "马蹄烧肉",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "肉沫缸豆",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "珍珠肉圆",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "葱油鲈鱼",
+      "category": "meat",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧排骨（1份）",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧田鱼",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧鸡腿",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "干煸泥鳅",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量。"
+    },
+    {
+      "name": "红烧羊肉面",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "酸菜钉螺",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量。"
+    },
+    {
+      "name": "红烧黄鱼",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "剁椒鱼尾",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧泥鳅",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧鸭块",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "爆炒肉",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；家常做法，口感适中。"
+    },
+    {
+      "name": "红烧鱼块",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧黑鱼",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧白萝卜排骨",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "红烧大排",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧虾",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "红烧芋艿",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧牛肉炖土豆",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧羊肉炖萝卜",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；萝卜清热化痰，有助消化。"
+    },
+    {
+      "name": "红烧鸡块",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧狮子头",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧鲳鱼",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧鸭腿",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧鸡中翅",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧鸡翅根",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧带鱼",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧排骨",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "红烧牛肉炖芋艿",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁。"
+    },
+    {
+      "name": "爆炒肉丝",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；家常做法，口感适中。"
+    },
+    {
+      "name": "红烧大头鱼",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红烧溪鱼（1份）",
+      "category": "meat",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量；传统做法，口味浓郁；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "辣子鸡丁    鱼香茄子",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "辣子鱼块       紫气东来",
+      "category": "meat",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "红署  清蒸鱼  芦笋 海带  鸡蛋 红罗卜",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；清淡做法，保留食材原味；鱼肉富含优质蛋白和不饱和脂肪酸；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "芹菜虾仁、胡萝卜、莴苣（水煮）、煮鸡蛋一个，主食蒸饺子3只",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；蒸制做法，营养保留完整；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "糙米饭   虾仁 荷兰豆  凉拌木耳    菠菜      鸡蛋",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "紫米饭   白灼大虾  芹菜   番茄豆腐汤    彩椒",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；清淡做法，保留食材原味；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "黑米饭   白灼鱿鱼   清炒豆苗  青菜豆腐汤",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；清淡做法，保留食材原味；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "尖椒炒牛柳，炒大白菜，，米饭，汤",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "剁椒鱼块，蒜苗炒腊肉，米饭，汤",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中；鱼肉富含优质蛋白和不饱和脂肪酸。"
+    },
+    {
+      "name": "尖椒炒蛋，糖醋里脊，米饭，汤",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "全麦卷饼，鸡胸肉，火腿，生菜，（胡萝卜，洋葱，鸡蛋 炒）黄瓜丝",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免；家常做法，口感适中；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "辣子鸡，炒西蓝花，米饭，汤",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供碳水化合物，为身体提供能量；高油高脂或不易消化，老年人应尽量避免；慢火炖煮，营养充分释放。"
+    },
+    {
+      "name": "白切鸡      干锅包菜",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "干锅鸡   凉拌腐竹木耳黄瓜",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；高油高脂或不易消化，老年人应尽量避免；木耳富含胶质，有益心血管健康。"
+    },
+    {
+      "name": "白切鸡,四季豆,秋葵,生菜,鸡蛋,红薯",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "猪头肉炒青椒       麻婆豆腐",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；豆腐富含植物蛋白和钙质。"
+    },
+    {
+      "name": "蒜台回锅肉     酸辣土豆丝",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用。"
+    },
+    {
+      "name": "清炒大白菜          毛血旺",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；适合老年人日常食用；家常做法，口感适中；绿叶蔬菜富含维生素和矿物质。"
+    },
+    {
+      "name": "香煎鸡排  西兰花    胡萝卜  生菜   西红柿  黄瓜  鸡蛋",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "牛肉丝，青椒，胡萝卜，豆芽，鸡蛋，毛芋",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "鸡翅根两个    鸡蛋    西兰花     木耳     土豆    娃娃菜     虾仁",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；虾肉鲜嫩，富含蛋白质和微量元素。"
+    },
+    {
+      "name": "蒜香排骨，菠菜，玉米，胡萝卜，鸡蛋，板栗南瓜",
+      "category": "set_meal",
+      "tags": [
+        "recommended"
+      ],
+      "description": "荤素搭配，营养均衡；适合老年人日常食用；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "火腿片➕鸡蛋➕南瓜➕荷兰豆➕玉米➕丝瓜➕青菜➕山药",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "荤素搭配，营养均衡；高油高脂或不易消化，老年人应尽量避免；鸡蛋营养丰富，易于吸收。"
+    },
+    {
+      "name": "香辣柠檬手撕鸡      凉拌豆皮",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "凉拌猪耳朵     梅菜四季豆",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "减脂餐     白切鸡",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；建议适量食用。"
+    },
+    {
+      "name": "水煮肉片     油焖茄子",
+      "category": "set_meal",
+      "tags": [
+        "limited"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高盐，建议控制食用量。"
+    },
+    {
+      "name": "天蓬下凡",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "金玉满堂",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "全家福",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "富含维生素、矿物质和膳食纤维；建议适量食用。"
+    },
+    {
+      "name": "中秋聚餐",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "建议适量食用。"
+    },
+    {
+      "name": "跑蹄拼窝窝头",
+      "category": "set_meal",
+      "tags": [
+        "moderate"
+      ],
+      "description": "建议适量食用。"
+    },
+    {
+      "name": "减脂餐-猪肉香肠沙拉",
+      "category": "set_meal",
+      "tags": [
+        "not_recommended"
+      ],
+      "description": "提供优质蛋白质和必需氨基酸；高油高脂或不易消化，老年人应尽量避免。"
+    },
+    {
+      "name": "三黄鸡炖粥",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "以三黄鸡为主料，与大米一同慢火炖煮成粥，鸡肉软烂脱骨，粥品绵密易消化。富含优质蛋白质、维生素B族及易于吸收的碳水化合物，能提供均衡营养，增强体力。适合牙口不好、消化功能减弱的老年人食用，建议作为主食少量多餐，搭配蔬菜食用更佳。"
+    },
+    {
+      "name": "清炒黄豆芽烩香菇粥",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "先将大米熬煮成浓稠的粥底。另起锅，用少量植物油将切片的鲜香菇和黄豆芽清炒至软，然后加入粥中一同烩煮片刻，使风味融合。清炒激发了香菇的香气，粥品软烂顺滑，豆芽保持些许口感但已足够软。此菜品提供了碳水化合物、植物蛋白和维生素。由于经过炒制，油脂含量略高于纯蒸煮菜品，消化功能尚可的老年人可适量食用，肠胃脆弱的老人需注意。"
+    },
+    {
+      "name": "番鸭山药粥",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "将番鸭肉切小块与山药、大米一同慢火熬煮成粥。番鸭肉提供优质蛋白质和铁，山药健脾益胃、助消化，大米提供碳水化合物。粥品软烂易消化，营养均衡，适合牙口不好、消化功能较弱的老年人作为主食食用。"
+    },
+    {
+      "name": "莴笋虾仁软炒饭",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "将精品带皮莴笋去皮后切小丁，与虾仁（切碎）、软米饭一同采用少油低温的方式轻柔翻炒，可加入少量高汤使其更加湿润软烂。虾仁提供优质蛋白质和微量元素，莴笋丁补充维生素和膳食纤维。炒制方式带来更丰富的香气，但需控制用油量并确保所有食材烹煮至软。适合食欲尚可、咀嚼能力一般的老年人换换口味，但需注意适量食用，避免过量油脂。"
+    },
+    {
+      "name": "萝卜苗虾仁蒸饺",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "使用市售的薄饺子皮或馄饨皮，内馅为剁碎的鲜虾仁与焯水后挤干水分的萝卜苗，混合少量调味。采用清蒸的方式烹饪，避免油炸。虾仁提供优质蛋白和微量元素，萝卜苗增加蔬菜摄入。成品外皮柔软，内馅鲜嫩易嚼。虽然整体软烂，但含有一定量的虾仁，建议对海鲜不过敏、咀嚼能力尚可的老年人适量食用，需细嚼慢咽。"
+    },
+    {
+      "name": "红烧花鲢鱼尾",
+      "category": "main",
+      "tags": [
+        "moderate"
+      ],
+      "description": "将花鲢鱼尾切段，用少量油煎至两面微黄，加入生抽、老抽、料酒、姜片、葱段和适量水，小火慢炖至汤汁浓稠、鱼肉软烂入味。红烧做法使鱼肉风味浓郁，口感软糯。鱼肉提供优质蛋白和矿物质，但调味相对较重，钠含量可能稍高。建议高血压或需控制钠摄入的老年人适量食用，并搭配清淡蔬菜。"
+    },
+    {
+      "name": "花鲢鱼尾豆腐汤",
+      "category": "main",
+      "tags": [
+        "recommended"
+      ],
+      "description": "将花鲢鱼尾煎香后，加入开水、姜片，大火煮沸后转小火慢炖至汤色奶白，再加入切块的嫩豆腐一同炖煮片刻，最后调味并撒上葱花。此汤品汤汁鲜美，鱼肉和豆腐均炖煮得极为软烂。鱼肉和豆腐均为优质蛋白质来源，且豆腐富含钙质，易于消化吸收。汤品水分充足，能有效为老年人补充水分和营养，尤其适合食欲不振或需要流质、半流质饮食的老年人。"
+    }
+  ]
+}

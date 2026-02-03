@@ -1,0 +1,3245 @@
+{
+  "metadata": {
+    "total_count": 366,
+    "categories": {
+      "vegetables": "蔬菜类",
+      "meat": "肉类",
+      "seafood": "海鲜类",
+      "tofu": "豆制品",
+      "dry_goods": "干货调料",
+      "grains": "米面杂粮",
+      "eggs_dairy": "蛋奶类",
+      "fruits": "水果类"
+    },
+    "source": "2025年11-12月食材调料清单（去重汇总）",
+    "extracted_date": "2025"
+  },
+  "ingredients": [
+    {
+      "name": "八宝米",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "低GI"
+      ]
+    },
+    {
+      "name": "八宝粥",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "低GI"
+      ]
+    },
+    {
+      "name": "三黄鸡",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "三层肉",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "三层肉沫",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "三洋泉卡兹脆鸡排",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "油炸",
+        "高脂"
+      ]
+    },
+    {
+      "name": "东星斑",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "深海鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "东瓯腊肉",
+      "category": "meat",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "中厚馄饨皮",
+      "category": "grains",
+      "tags": [
+        "面食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "乌米饭",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "花青素"
+      ]
+    },
+    {
+      "name": "乌鸡",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "滋补",
+        "低脂"
+      ]
+    },
+    {
+      "name": "九节虾",
+      "category": "seafood",
+      "tags": [
+        "虾类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "五香豆腐干",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "仔排",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "佛手瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "党参",
+      "category": "dry_goods",
+      "tags": [
+        "药材",
+        "滋补"
+      ]
+    },
+    {
+      "name": "八仙溪咸鸭蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "冰鲜咸肉",
+      "category": "meat",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "冰鲜墨鱼",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "冰鲜大黄鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "深海鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "冰鲜小黄鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "深海鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "冰鲜琵琶腿",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "冰鲜鱿鱼",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "冰鲜鸡胸肉",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "冰鲜鸭蝴蝶",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "内脏",
+        "适量"
+      ]
+    },
+    {
+      "name": "冰鲜鸭边腿",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "冷冻鸭舌",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "内脏",
+        "适量"
+      ]
+    },
+    {
+      "name": "初心麻球",
+      "category": "grains",
+      "tags": [
+        "油炸",
+        "高糖",
+        "限量"
+      ]
+    },
+    {
+      "name": "勇峰雪花鸡柳",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "千张",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "博大鸡翅根",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "去壳鹌鹑蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "去尾螺丝",
+      "category": "seafood",
+      "tags": [
+        "贝类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "去尾钉螺",
+      "category": "seafood",
+      "tags": [
+        "贝类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "去皮大蒜子",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "杀菌",
+        "提鲜"
+      ]
+    },
+    {
+      "name": "去皮莴笋",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "双汇方腿",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "双汇王中王火腿肠",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "味极鲜",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "适量"
+      ]
+    },
+    {
+      "name": "咸排骨",
+      "category": "meat",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "咸菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "咸蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "咸鱼干",
+      "category": "seafood",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "咸鲜鮸鱼片",
+      "category": "seafood",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "咸鸭蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "四季宝花生酱",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "高脂",
+        "适量"
+      ]
+    },
+    {
+      "name": "四季豆",
+      "category": "vegetables",
+      "tags": [
+        "豆类",
+        "膳食纤维",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "国产红提",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "花青素",
+        "适量"
+      ]
+    },
+    {
+      "name": "圆手工面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "土鸡",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "圣农鸡翅尖",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "圣女果",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "番茄红素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "大头虾",
+      "category": "seafood",
+      "tags": [
+        "虾类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "大生姜",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "去腥",
+        "暖胃"
+      ]
+    },
+    {
+      "name": "大闸蟹",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "高蛋白",
+        "适量"
+      ]
+    },
+    {
+      "name": "大黄豆",
+      "category": "grains",
+      "tags": [
+        "豆类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "天任冻青豆",
+      "category": "vegetables",
+      "tags": [
+        "豆类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "天任杂菜",
+      "category": "vegetables",
+      "tags": [
+        "蔬菜",
+        "混合"
+      ]
+    },
+    {
+      "name": "太太乐味精",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "太太乐鸡精",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "夹心肉",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "夹心肉末",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "夹心肉沫",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "好又香园泰式酥肉松",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "安井千夜豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "安井南瓜饼",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "淀粉",
+        "适量"
+      ]
+    },
+    {
+      "name": "安井手抓饼",
+      "category": "grains",
+      "tags": [
+        "面食",
+        "油炸",
+        "高脂"
+      ]
+    },
+    {
+      "name": "安井鱼豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "小干香菇",
+      "category": "dry_goods",
+      "tags": [
+        "菌菇",
+        "提鲜",
+        "多糖"
+      ]
+    },
+    {
+      "name": "小溪鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "小米",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "养胃",
+        "低GI"
+      ]
+    },
+    {
+      "name": "小肠",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "适量"
+      ]
+    },
+    {
+      "name": "小蚝油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "适量"
+      ]
+    },
+    {
+      "name": "山粉",
+      "category": "grains",
+      "tags": [
+        "淀粉",
+        "碳水"
+      ]
+    },
+    {
+      "name": "山粉面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "带泥咸鸭蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "带骨羊肉",
+      "category": "meat",
+      "tags": [
+        "羊肉",
+        "红肉",
+        "适量"
+      ]
+    },
+    {
+      "name": "干海带",
+      "category": "dry_goods",
+      "tags": [
+        "海藻",
+        "膳食纤维",
+        "碘"
+      ]
+    },
+    {
+      "name": "干虾皮",
+      "category": "dry_goods",
+      "tags": [
+        "海鲜",
+        "高钙",
+        "高钠"
+      ]
+    },
+    {
+      "name": "干豆角",
+      "category": "dry_goods",
+      "tags": [
+        "干货",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "干香菇",
+      "category": "dry_goods",
+      "tags": [
+        "菌菇",
+        "提鲜",
+        "多糖"
+      ]
+    },
+    {
+      "name": "干黑木耳",
+      "category": "dry_goods",
+      "tags": [
+        "菌菇",
+        "膳食纤维",
+        "铁"
+      ]
+    },
+    {
+      "name": "年糕片",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "当归",
+      "category": "dry_goods",
+      "tags": [
+        "药材",
+        "滋补"
+      ]
+    },
+    {
+      "name": "德香纪早餐大油条",
+      "category": "grains",
+      "tags": [
+        "油炸",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "手工宽面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "手工面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "排骨",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "新鲜牛腩",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "红肉",
+        "适量"
+      ]
+    },
+    {
+      "name": "方腿",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "无籽红提",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "花青素",
+        "适量"
+      ]
+    },
+    {
+      "name": "明星榨菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "木耳",
+      "category": "dry_goods",
+      "tags": [
+        "菌菇",
+        "膳食纤维",
+        "铁"
+      ]
+    },
+    {
+      "name": "木薯粉",
+      "category": "grains",
+      "tags": [
+        "淀粉",
+        "碳水"
+      ]
+    },
+    {
+      "name": "本地三粉",
+      "category": "grains",
+      "tags": [
+        "淀粉",
+        "碳水"
+      ]
+    },
+    {
+      "name": "本地生姜",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "去腥",
+        "暖胃"
+      ]
+    },
+    {
+      "name": "杂粮粉",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "李记鱼酸菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "板油",
+      "category": "meat",
+      "tags": [
+        "猪油",
+        "高脂",
+        "禁用"
+      ]
+    },
+    {
+      "name": "枸杞",
+      "category": "dry_goods",
+      "tags": [
+        "干果",
+        "滋补",
+        "护眼"
+      ]
+    },
+    {
+      "name": "柠檬凤爪",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "桂圆",
+      "category": "dry_goods",
+      "tags": [
+        "干果",
+        "补血",
+        "适量"
+      ]
+    },
+    {
+      "name": "桂鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "梅干菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "榨菜片",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "水发海参",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "水潺",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "水面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "水鸭",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "汪刺鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "沙县豆腐皮",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "油脂",
+        "适量"
+      ]
+    },
+    {
+      "name": "油炸猪皮",
+      "category": "meat",
+      "tags": [
+        "猪皮",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "油豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "油炸",
+        "高脂"
+      ]
+    },
+    {
+      "name": "油面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "泡打粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "膨松剂"
+      ]
+    },
+    {
+      "name": "泥鳅",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "活对虾",
+      "category": "seafood",
+      "tags": [
+        "虾类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "活小鲍鱼",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "活草虾",
+      "category": "seafood",
+      "tags": [
+        "虾类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "海天黄豆酱",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "适量"
+      ]
+    },
+    {
+      "name": "海带",
+      "category": "dry_goods",
+      "tags": [
+        "海藻",
+        "膳食纤维",
+        "碘"
+      ]
+    },
+    {
+      "name": "海带苗",
+      "category": "dry_goods",
+      "tags": [
+        "海藻",
+        "膳食纤维",
+        "碘"
+      ]
+    },
+    {
+      "name": "海蜇",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "低脂",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "海霸王原味香肠",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "海鲈鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "海水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "温州手工鱼饼",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "温州鮸鱼鱼丸",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "湘西外婆菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "湿海带丝",
+      "category": "dry_goods",
+      "tags": [
+        "海藻",
+        "膳食纤维",
+        "碘"
+      ]
+    },
+    {
+      "name": "湿粗粉干",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "灌装红腰豆",
+      "category": "vegetables",
+      "tags": [
+        "豆类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "烤鸭",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "加工品",
+        "高脂"
+      ]
+    },
+    {
+      "name": "煎豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "燕麦片",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "膳食纤维",
+        "低GI"
+      ]
+    },
+    {
+      "name": "牛排骨",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "牛筒骨",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "牛肉丝",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "红肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "牛腱子",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "红肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "猪五花肉",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "猪五花肉末",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "猪大肠",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "猪头",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "适量"
+      ]
+    },
+    {
+      "name": "猪夹心肉丝",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "猪心",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高蛋白",
+        "适量"
+      ]
+    },
+    {
+      "name": "猪排骨",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "猪杂排",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "猪皮",
+      "category": "meat",
+      "tags": [
+        "猪皮",
+        "胶原蛋白",
+        "高脂"
+      ]
+    },
+    {
+      "name": "猪精肉末",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "猪耳朵",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "软骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "猪肚",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高蛋白",
+        "适量"
+      ]
+    },
+    {
+      "name": "猪肝",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高胆固醇",
+        "限量",
+        "心血管病禁忌"
+      ]
+    },
+    {
+      "name": "猪脚",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "胶原蛋白",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "猪脚蹄",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "胶原蛋白",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "猪腰",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高胆固醇",
+        "限量"
+      ]
+    },
+    {
+      "name": "猪血",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "铁",
+        "低脂"
+      ]
+    },
+    {
+      "name": "猪里脊肉",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "玉米粉",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "珍享台湾道地肠",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "甜面酱",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "高糖",
+        "适量"
+      ]
+    },
+    {
+      "name": "生抽",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "适量"
+      ]
+    },
+    {
+      "name": "生粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "淀粉"
+      ]
+    },
+    {
+      "name": "田鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "番茄酱",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "番茄红素",
+        "适量"
+      ]
+    },
+    {
+      "name": "番鸭",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "白玉菇",
+      "category": "vegetables",
+      "tags": [
+        "菌菇",
+        "多糖",
+        "低热量"
+      ]
+    },
+    {
+      "name": "白糖",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "高糖",
+        "限量"
+      ]
+    },
+    {
+      "name": "白胡椒粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "提鲜"
+      ]
+    },
+    {
+      "name": "白芝麻",
+      "category": "dry_goods",
+      "tags": [
+        "坚果",
+        "芝麻",
+        "钙"
+      ]
+    },
+    {
+      "name": "白芷粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "香料"
+      ]
+    },
+    {
+      "name": "白菜腌",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "皮蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "益客鸡胸肉",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "益客鸭胗",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高蛋白",
+        "适量"
+      ]
+    },
+    {
+      "name": "盐",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "严控",
+        "每日≤5g"
+      ]
+    },
+    {
+      "name": "碱",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "碱面"
+      ]
+    },
+    {
+      "name": "碱水面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "碱粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "碱面"
+      ]
+    },
+    {
+      "name": "祥泰丰奥尔良鸡丁",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "米",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水",
+        "高GI"
+      ]
+    },
+    {
+      "name": "米冻",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "米面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "粉干",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "粗米线",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "精品儿菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品八棱瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品冬笋",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "精品包心菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品去壳水果玉米",
+      "category": "vegetables",
+      "tags": [
+        "谷物",
+        "膳食纤维",
+        "甜味"
+      ]
+    },
+    {
+      "name": "精品去皮小毛芋",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "淀粉",
+        "适量"
+      ]
+    },
+    {
+      "name": "精品圆小南瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "胡萝卜素",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "精品大土豆",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "淀粉",
+        "适量"
+      ]
+    },
+    {
+      "name": "精品大娃娃菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品大尖椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品大白菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品大红薯",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "膳食纤维",
+        "低GI"
+      ]
+    },
+    {
+      "name": "精品大蒜叶",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "杀菌",
+        "提鲜"
+      ]
+    },
+    {
+      "name": "精品小白菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品小米椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品小葱",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "提鲜",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品小黄瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "水分",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品山药",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "黏液蛋白",
+        "养胃",
+        "软烂"
+      ]
+    },
+    {
+      "name": "精品带壳水果玉米",
+      "category": "vegetables",
+      "tags": [
+        "谷物",
+        "膳食纤维",
+        "甜味"
+      ]
+    },
+    {
+      "name": "精品带壳甜玉米",
+      "category": "vegetables",
+      "tags": [
+        "谷物",
+        "膳食纤维",
+        "甜味"
+      ]
+    },
+    {
+      "name": "精品带皮小土豆",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "淀粉",
+        "适量"
+      ]
+    },
+    {
+      "name": "精品带皮小毛芋",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "淀粉",
+        "适量"
+      ]
+    },
+    {
+      "name": "精品带皮莴笋",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品平菇",
+      "category": "vegetables",
+      "tags": [
+        "菌菇",
+        "多糖",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品散花菜",
+      "category": "vegetables",
+      "tags": [
+        "花菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品无籽麒麟瓜",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "水分",
+        "适量"
+      ]
+    },
+    {
+      "name": "精品本地茄子",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "茄子",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品杏鲍菇",
+      "category": "vegetables",
+      "tags": [
+        "菌菇",
+        "多糖",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品杭椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品油冬菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品油麦菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "膳食纤维",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品洋葱",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "槲皮素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品球生菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品生菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品白萝卜",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品盘菜",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品砂糖橘",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "维生素C",
+        "适量"
+      ]
+    },
+    {
+      "name": "精品紫薯",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "花青素",
+        "膳食纤维",
+        "低GI"
+      ]
+    },
+    {
+      "name": "精品红圆椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品红线椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品老南瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "胡萝卜素",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "精品胡萝卜",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "胡萝卜素",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "精品芥菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品芹菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "膳食纤维",
+        "降压"
+      ]
+    },
+    {
+      "name": "精品莲藕",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "膳食纤维",
+        "黏液蛋白"
+      ]
+    },
+    {
+      "name": "精品菠菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "铁",
+        "叶酸",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品蒜苔",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "大蒜素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品螺丝椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品西兰花",
+      "category": "vegetables",
+      "tags": [
+        "花菜",
+        "维生素C",
+        "抗癌",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品西红柿",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "番茄红素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品西芹",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "膳食纤维",
+        "降压"
+      ]
+    },
+    {
+      "name": "精品西葫芦",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品豇豆",
+      "category": "vegetables",
+      "tags": [
+        "豆类",
+        "膳食纤维",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "精品贝贝南瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "胡萝卜素",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "精品金针菇",
+      "category": "vegetables",
+      "tags": [
+        "菌菇",
+        "多糖",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "精品铁棍山药",
+      "category": "vegetables",
+      "tags": [
+        "根茎",
+        "黏液蛋白",
+        "养胃"
+      ]
+    },
+    {
+      "name": "精品青丝瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品青圆椒",
+      "category": "vegetables",
+      "tags": [
+        "辣椒",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品韭菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "膳食纤维",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品香菇菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品香菜",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "提鲜",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品鲜香菇",
+      "category": "vegetables",
+      "tags": [
+        "菌菇",
+        "多糖",
+        "提鲜",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品黄叶菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "精品黄瓜",
+      "category": "vegetables",
+      "tags": [
+        "瓜果",
+        "水分",
+        "低热量"
+      ]
+    },
+    {
+      "name": "糯米粉",
+      "category": "grains",
+      "tags": [
+        "糯质",
+        "高GI",
+        "适量"
+      ]
+    },
+    {
+      "name": "素面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "紫甘蓝",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "花青素",
+        "维生素"
+      ]
+    },
+    {
+      "name": "紫菜",
+      "category": "dry_goods",
+      "tags": [
+        "海藻",
+        "膳食纤维",
+        "碘"
+      ]
+    },
+    {
+      "name": "红九九",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "红剁椒",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "高钠",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "红枣",
+      "category": "dry_goods",
+      "tags": [
+        "干果",
+        "补血",
+        "适量"
+      ]
+    },
+    {
+      "name": "红油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "辣椒油",
+        "高脂"
+      ]
+    },
+    {
+      "name": "红薯粉丝",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "红豆",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "膳食纤维",
+        "低GI"
+      ]
+    },
+    {
+      "name": "细水面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "绿豆",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "清热",
+        "低GI"
+      ]
+    },
+    {
+      "name": "绿豆芽",
+      "category": "vegetables",
+      "tags": [
+        "豆芽",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "羊排骨",
+      "category": "meat",
+      "tags": [
+        "羊肉",
+        "带骨",
+        "适量"
+      ]
+    },
+    {
+      "name": "翠冠梨",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "润肺",
+        "水分"
+      ]
+    },
+    {
+      "name": "老豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白",
+        "高钙"
+      ]
+    },
+    {
+      "name": "肉皮",
+      "category": "meat",
+      "tags": [
+        "猪皮",
+        "胶原蛋白",
+        "高脂"
+      ]
+    },
+    {
+      "name": "脐橙",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "维生素C"
+      ]
+    },
+    {
+      "name": "腌黄瓜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "腐竹",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "腰肉",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "芥菜心",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "花斑蛤",
+      "category": "seafood",
+      "tags": [
+        "贝类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "花椒粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "香料"
+      ]
+    },
+    {
+      "name": "花生米",
+      "category": "dry_goods",
+      "tags": [
+        "坚果",
+        "蛋白质",
+        "适量"
+      ]
+    },
+    {
+      "name": "花螺",
+      "category": "seafood",
+      "tags": [
+        "贝类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "花鲢鱼头",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "花鲢鱼尾",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "苦麻",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "苦味",
+        "低热量"
+      ]
+    },
+    {
+      "name": "茶叶蛋料",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "香料"
+      ]
+    },
+    {
+      "name": "莲子",
+      "category": "dry_goods",
+      "tags": [
+        "干果",
+        "安神",
+        "养胃"
+      ]
+    },
+    {
+      "name": "菊花菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "菊花",
+        "低热量"
+      ]
+    },
+    {
+      "name": "菜油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "油脂",
+        "适量"
+      ]
+    },
+    {
+      "name": "菜籽油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "油脂",
+        "适量"
+      ]
+    },
+    {
+      "name": "萝卜苗",
+      "category": "vegetables",
+      "tags": [
+        "苗菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "蒸山粉饺",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "淀粉"
+      ]
+    },
+    {
+      "name": "蒸鱼鼓油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "适量"
+      ]
+    },
+    {
+      "name": "藠头",
+      "category": "vegetables",
+      "tags": [
+        "调味",
+        "蒜味",
+        "低热量"
+      ]
+    },
+    {
+      "name": "虫草花干",
+      "category": "dry_goods",
+      "tags": [
+        "菌菇",
+        "滋补"
+      ]
+    },
+    {
+      "name": "虾皮",
+      "category": "dry_goods",
+      "tags": [
+        "海鲜",
+        "高钙",
+        "高钠"
+      ]
+    },
+    {
+      "name": "蚝油",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "适量"
+      ]
+    },
+    {
+      "name": "蛤蜊",
+      "category": "seafood",
+      "tags": [
+        "贝类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "蜜桔",
+      "category": "fruits",
+      "tags": [
+        "水果",
+        "维生素C",
+        "适量"
+      ]
+    },
+    {
+      "name": "蟹肉棒",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "血蛤",
+      "category": "seafood",
+      "tags": [
+        "贝类",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "袋装天任玉米粒",
+      "category": "vegetables",
+      "tags": [
+        "谷物",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "袋装安井玉兔包",
+      "category": "grains",
+      "tags": [
+        "点心",
+        "高糖",
+        "适量"
+      ]
+    },
+    {
+      "name": "豆瓣酱",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "含钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "豆腐丝",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "豆腐乳",
+      "category": "dry_goods",
+      "tags": [
+        "豆制品",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "豆腐干",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "跑蹄",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "蹄髈",
+        "高脂"
+      ]
+    },
+    {
+      "name": "辣椒段",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "辣椒碎",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "辣椒粉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "速冻带鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "深海鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "速冻带鱼段",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "深海鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "速冻毛豆仁",
+      "category": "vegetables",
+      "tags": [
+        "豆类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "速冻牛腩",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "红肉",
+        "适量"
+      ]
+    },
+    {
+      "name": "速冻猪脚片",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "高脂",
+        "限量"
+      ]
+    },
+    {
+      "name": "酵母",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "发酵"
+      ]
+    },
+    {
+      "name": "酸球菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "酸豆角",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "里脊肉",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "里脊肉丝",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "里脊肉丝片",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "里脊肉沫",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "里脊肉片",
+      "category": "meat",
+      "tags": [
+        "猪肉",
+        "瘦肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "鑫富饶腐竹",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "锅圈食汇巴适毛肚",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "锅圈食汇白千层牛百叶",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "长糯米",
+      "category": "grains",
+      "tags": [
+        "糯质",
+        "高GI",
+        "适量"
+      ]
+    },
+    {
+      "name": "长豆干",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "阳江豆豉",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "高钠"
+      ]
+    },
+    {
+      "name": "阿忠五香榨菜丝",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "阿忠五香榨菜块",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "阿美姐纯手工蛋饺",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "雪菜",
+      "category": "dry_goods",
+      "tags": [
+        "腌制品",
+        "高钠",
+        "禁用"
+      ]
+    },
+    {
+      "name": "雪顶玉子豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "雪顶盒豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "青剁椒",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "高钠",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "青蟹",
+      "category": "seafood",
+      "tags": [
+        "海鲜",
+        "高蛋白",
+        "适量"
+      ]
+    },
+    {
+      "name": "面条",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "面粉",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "饺子皮",
+      "category": "grains",
+      "tags": [
+        "面食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "香林达热狗香肠",
+      "category": "meat",
+      "tags": [
+        "加工肉",
+        "高钠",
+        "限量"
+      ]
+    },
+    {
+      "name": "香菇",
+      "category": "vegetables",
+      "tags": [
+        "菌菇",
+        "多糖",
+        "提鲜",
+        "低热量"
+      ]
+    },
+    {
+      "name": "高山娃娃菜",
+      "category": "vegetables",
+      "tags": [
+        "叶菜",
+        "维生素",
+        "低热量"
+      ]
+    },
+    {
+      "name": "高盛大鸡爪",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "加工品",
+        "高钠"
+      ]
+    },
+    {
+      "name": "鲈鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "低脂"
+      ]
+    },
+    {
+      "name": "鲜牛肉",
+      "category": "meat",
+      "tags": [
+        "牛肉",
+        "红肉",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "鲜百合",
+      "category": "vegetables",
+      "tags": [
+        "百合",
+        "润肺",
+        "低热量"
+      ]
+    },
+    {
+      "name": "鲜鸭血",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "铁",
+        "低脂"
+      ]
+    },
+    {
+      "name": "鲫鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "鸡蛋",
+      "category": "eggs_dairy",
+      "tags": [
+        "蛋类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "鸡蛋手工面",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水"
+      ]
+    },
+    {
+      "name": "鸭肠",
+      "category": "meat",
+      "tags": [
+        "内脏",
+        "高蛋白",
+        "适量"
+      ]
+    },
+    {
+      "name": "鸽子",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "黄花菜",
+      "category": "dry_goods",
+      "tags": [
+        "干货",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "黄花菜干",
+      "category": "dry_goods",
+      "tags": [
+        "干货",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "黄豆",
+      "category": "grains",
+      "tags": [
+        "豆类",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "黄豆芽",
+      "category": "vegetables",
+      "tags": [
+        "豆芽",
+        "维生素C",
+        "低热量"
+      ]
+    },
+    {
+      "name": "黄飞鸿",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "辣椒"
+      ]
+    },
+    {
+      "name": "黑米",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "花青素",
+        "低GI"
+      ]
+    },
+    {
+      "name": "黑胡椒汁",
+      "category": "dry_goods",
+      "tags": [
+        "调料",
+        "香料"
+      ]
+    },
+    {
+      "name": "黑脚鸡",
+      "category": "meat",
+      "tags": [
+        "禽类",
+        "白肉",
+        "低脂"
+      ]
+    },
+    {
+      "name": "黑芝麻",
+      "category": "dry_goods",
+      "tags": [
+        "坚果",
+        "芝麻",
+        "钙"
+      ]
+    },
+    {
+      "name": "黑鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "淡水鱼",
+        "高蛋白",
+        "低脂"
+      ]
+    },
+    {
+      "name": "齐明海带结",
+      "category": "dry_goods",
+      "tags": [
+        "海藻",
+        "膳食纤维",
+        "碘"
+      ]
+    },
+    {
+      "name": "龙口粉丝",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "膳食纤维"
+      ]
+    },
+    {
+      "name": "青田绿豆腐",
+      "category": "tofu",
+      "tags": [
+        "豆制品",
+        "地方特色",
+        "高蛋白"
+      ]
+    },
+    {
+      "name": "大米",
+      "category": "grains",
+      "tags": [
+        "主食",
+        "精制碳水",
+        "高GI"
+      ]
+    },
+    {
+      "name": "糙米",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "膳食纤维",
+        "低GI"
+      ]
+    },
+    {
+      "name": "红米",
+      "category": "grains",
+      "tags": [
+        "杂粮",
+        "花青素",
+        "低GI"
+      ]
+    },
+    {
+      "name": "白木耳",
+      "category": "dry_goods",
+      "tags": [
+        "菌菇",
+        "膳食纤维",
+        "银耳"
+      ]
+    },
+    {
+      "name": "五加皮",
+      "category": "dry_goods",
+      "tags": [
+        "药材",
+        "滋补"
+      ]
+    },
+    {
+      "name": "多宝鱼",
+      "category": "seafood",
+      "tags": [
+        "鱼类",
+        "深海鱼",
+        "Omega-3"
+      ]
+    },
+    {
+      "name": "鸡架子",
+      "category": "meat",
+      "tags": [
+        "禽类"
+      ]
+    }
+  ]
+}
