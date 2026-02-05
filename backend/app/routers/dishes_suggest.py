@@ -266,7 +266,7 @@ async def analyze_ingredients_ai(ingredients: List[str]) -> dict:
         )
         
         llm_client = LLMClient(llm_settings)
-        response = await llm_client.chat_completion("", prompt)
+        response = await llm_client.chat_completion(prompt)
         response_text = llm_client.get_response_content(response)
         await llm_client.close()
         
@@ -446,7 +446,7 @@ async def analyze_text(request: TextAnalyzeRequest) -> dict:
         )
         
         llm_client = LLMClient(llm_settings)
-        response = await llm_client.chat_completion("", prompt)
+        response = await llm_client.chat_completion(prompt)
         response_text = llm_client.get_response_content(response)
         await llm_client.close()
         
@@ -749,7 +749,7 @@ async def generate_dish(request: GenerateDishRequest) -> dict:
         
         # 创建LLM客户端
         llm_client = LLMClient(llm_settings)
-        response = await llm_client.chat_completion("", prompt)
+        response = await llm_client.chat_completion(prompt)
         response_text = llm_client.get_response_content(response)
         
         # 关闭客户端

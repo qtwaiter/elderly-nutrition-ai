@@ -1,0 +1,72 @@
+# AI养老食堂菜谱营养风险评估系统 - Docker镜像 (精简版)
+# 目标：< 500MB
+
+# =================== 阶段1: 构建前端 ===================
+FROM node:20-alpine AS frontend-builder
+
+WORKDIR /app/frontend
+COPY frontend/package*.json ./
+RUN npm config set registry https://registry.npmmirror.com && npm install
+COPY frontend/ ./
+RUN npm run build
+
+# =================== 阶段2: 使用slim镜像 ===================
+FROM python:3.11-slim-bookworm AS backend
+
+WORKDIR /app
+
+# 配置国内pip镜像
+RUN mkdir -p /root/.pip && \
+    echo '[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\ntimeout = 300\ntrusted-host = pypi.tuna.tsinghua.edu.cn' > /root/.pip/pip.conf
+
+# 只安装最必要的系统依赖（WeasyPrint的GTK库是主要空间占用）
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libpango-1.0-0 \
+    libpangoft2-1.0-0 \
+    libharfbuzz0b \
+    libglib2.0-0 \
+    curl \
+    supervisor \
+    nginx-light \
+    && rm -rf /var/lib/apt/lists/* /var/cache/apt/*
+
+# 复制并安装Python依赖
+COPY backend/requirements.txt .
+RUN pip install --no-cache-dir --timeout 300 -r requirements.txt gunicorn
+
+# 复制后端代码
+COPY backend/ ./backend/
+RUN mkdir -p /app/data/uploads /app/data/outputs /app/data/db /app/logs
+
+# =================== 阶段3: 最终镜像 ===================
+FROM backend AS final
+
+# 复制前端构建产物
+COPY --from=frontend-builder /app/frontend/dist /usr/share/nginx/html
+
+# 复制配置
+COPY docker/nginx.conf /etc/nginx/sites-available/default
+RUN rm -f /etc/nginx/sites-enabled/default && \
+    ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
+COPY docker/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
+COPY docker/start.sh /start.sh
+RUN chmod +x /start.sh
+
+# 清理不必要的文件
+RUN rm -rf /root/.cache /tmp/* /var/tmp/*
+
+ENV PYTHONPATH=/app/backend \
+    DATA_DIR=/app/data \
+    UPLOAD_DIR=/app/data/uploads \
+    OUTPUT_DIR=/app/data/outputs \
+    DATABASE_URL=sqlite:////app/data/db/app.db \
+    HOST=0.0.0.0 \
+    PORT=8000 \
+    DEBUG=false
+
+EXPOSE 80
+
+HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
+    CMD curl -f http://localhost/api/health || exit 1
+
+CMD ["/start.sh"]

@@ -1,0 +1,72 @@
+# AI养老食堂菜谱营养风险评估系统 - Docker镜像 (终极精简版)
+# 移除PDF支持，目标：< 300MB
+# 注意：此版本不支持PDF导出，其他功能正常
+
+# =================== 阶段1: 构建前端 ===================
+FROM node:20-alpine AS frontend-builder
+
+WORKDIR /app/frontend
+COPY frontend/package*.json ./
+RUN npm config set registry https://registry.npmmirror.com && npm install
+COPY frontend/ ./
+RUN npm run build
+
+# =================== 阶段2: 精简后端 ===================
+FROM python:3.11-slim-bookworm AS backend
+
+WORKDIR /app
+
+# 配置国内pip镜像
+RUN mkdir -p /root/.pip && \
+    echo '[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\ntimeout = 300\ntrusted-host = pypi.tuna.tsinghua.edu.cn' > /root/.pip/pip.conf
+
+# 只安装Web服务器和基础依赖
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    supervisor \
+    nginx-light \
+    && rm -rf /var/lib/apt/lists/* /var/cache/apt/*
+
+# 安装Python依赖（移除weasyprint）
+RUN pip install --no-cache-dir --timeout 300 \
+    fastapi uvicorn python-multipart pydantic pydantic-settings \
+    httpx aiofiles pandas openpyxl python-docx markdown \
+    jinja2 sqlalchemy aiosqlite python-jose passlib pillow \
+    qrcode reportlab
+
+# 复制后端代码
+COPY backend/ ./backend/
+RUN mkdir -p /app/data/uploads /app/data/outputs /app/data/db /app/logs
+
+# =================== 阶段3: 最终镜像 ===================
+FROM backend AS final
+
+# 复制前端构建产物
+COPY --from=frontend-builder /app/frontend/dist /usr/share/nginx/html
+
+# 复制配置
+COPY docker/nginx.conf /etc/nginx/sites-available/default
+RUN rm -f /etc/nginx/sites-enabled/default && \
+    ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
+COPY docker/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
+COPY docker/start.sh /start.sh
+RUN chmod +x /start.sh
+
+# 清理
+RUN rm -rf /root/.cache /tmp/* /var/tmp/* /usr/share/doc /usr/share/man
+
+ENV PYTHONPATH=/app/backend \
+    DATA_DIR=/app/data \
+    UPLOAD_DIR=/app/data/uploads \
+    OUTPUT_DIR=/app/data/outputs \
+    DATABASE_URL=sqlite:////app/data/db/app.db \
+    HOST=0.0.0.0 \
+    PORT=8000 \
+    DEBUG=false
+
+EXPOSE 80
+
+HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
+    CMD curl -f http://localhost/api/health || exit 1
+
+CMD ["/start.sh"]

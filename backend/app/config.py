@@ -14,6 +14,9 @@ class Settings(BaseSettings):
     APP_NAME: str = "AI养老食堂菜谱营养风险评估系统"
     APP_VERSION: str = "1.0.0"
     DEBUG: bool = Field(default=False, env="DEBUG")
+    
+    # 安全配置
+    SECRET_KEY: str = Field(default="change-me-in-production-secret-key-2025", env="SECRET_KEY")
 
     # 服务器配置
     HOST: str = Field(default="0.0.0.0", env="HOST")

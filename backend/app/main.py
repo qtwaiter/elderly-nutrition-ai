@@ -11,9 +11,14 @@ from fastapi.responses import FileResponse
 
 from .config import settings
 from .services.data_store import DataStore
+from .database import init_db, close_db
+
+# 导入模型以确保表被创建（必须在 init_db 之前）
+from .models.user import User
 
 # 导入路由
 from .routers import upload, analyze, settings as settings_router, ingredients, dishes, dishes_suggest, health_data
+from .routers import auth, users
 
 
 # 全局数据存储实例
@@ -33,6 +38,9 @@ async def lifespan(app: FastAPI):
     os.makedirs(settings.OUTPUT_DIR, exist_ok=True)
     os.makedirs(settings.DATA_DIR, exist_ok=True)
 
+    # 初始化数据库
+    await init_db()
+
     # 初始化数据存储
     data_store = DataStore(settings.DATA_DIR)
     stats = data_store.get_statistics()
@@ -45,6 +53,7 @@ async def lifespan(app: FastAPI):
     yield
 
     # 关闭时清理
+    await close_db()
     print("[STOP] 应用关闭")
 
 
@@ -73,6 +82,8 @@ app.include_router(ingredients.router)
 app.include_router(dishes.router)
 app.include_router(dishes_suggest.router)
 app.include_router(health_data.router)
+app.include_router(auth.router)
+app.include_router(users.router)
 
 # 静态文件服务（前端构建文件）
 frontend_dir = os.path.join(os.path.dirname(__file__), "../static")

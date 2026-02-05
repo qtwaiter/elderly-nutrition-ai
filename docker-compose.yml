@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  elderly-nutrition-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: elderly-nutrition-ai:latest
+    container_name: elderly-nutrition-ai
+    restart: unless-stopped
+    ports:
+      - "8080:80"  # 访问端口，可根据需要修改
+    volumes:
+      # 数据持久化 - 保存上传文件、报告和数据库
+      - ./data:/app/data
+      # 日志目录
+      - ./logs:/app/logs
+    environment:
+      # 调试模式 - 生产环境请设置为 false
+      - DEBUG=false
+      # 默认LLM提供商 (deepseek/kimi/qwen/openai)
+      - DEFAULT_LLM_PROVIDER=deepseek
+      # 默认API密钥 (可选，首次使用可在Web界面配置)
+      # - DEFAULT_LLM_API_KEY=your-api-key-here
+      # 默认模型
+      - DEFAULT_LLM_MODEL=deepseek-chat
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    networks:
+      - elderly-nutrition-network
+
+networks:
+  elderly-nutrition-network:
+    driver: bridge

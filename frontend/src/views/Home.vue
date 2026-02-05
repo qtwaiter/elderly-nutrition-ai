@@ -22,11 +22,11 @@
       <div class="hero-decoration">
         <div class="floating-card card-1">
           <el-icon :size="24"><Food /></el-icon>
-          <span>362种食材</span>
+          <span>{{ appStore.stats.ingredients_count || 0 }}种食材</span>
         </div>
         <div class="floating-card card-2">
           <el-icon :size="24"><Dish /></el-icon>
-          <span>600+菜品</span>
+          <span>{{ dishesTotal || 0 }}道菜品</span>
         </div>
         <div class="floating-card card-3">
           <el-icon :size="24"><TrendCharts /></el-icon>
@@ -83,7 +83,7 @@
               <el-icon :size="32"><Dish /></el-icon>
             </div>
             <div class="stat-content">
-              <div class="stat-value">600+</div>
+              <div class="stat-value">{{ dishesTotal || 0 }}</div>
               <div class="stat-label">菜品库</div>
               <div class="stat-trend">
                 <el-icon><View /></el-icon>
@@ -194,7 +194,7 @@
               </div>
               <div class="action-text">
                 <div class="action-title">食材管理</div>
-                <div class="action-desc">362种食材</div>
+                <div class="action-desc">{{ appStore.stats.ingredients_count || 0 }}种食材</div>
               </div>
             </div>
             <div class="action-item" @click="$router.push('/dishes')">
@@ -203,7 +203,7 @@
               </div>
               <div class="action-text">
                 <div class="action-title">菜品库</div>
-                <div class="action-desc">600+菜品</div>
+                <div class="action-desc">{{ dishesTotal || 0 }}道菜品</div>
               </div>
             </div>
           </div>
@@ -279,7 +279,7 @@
                 <div class="category-count">{{ cat.count }}道</div>
               </div>
               <el-progress 
-                :percentage="(cat.count / 600 * 100).toFixed(0)" 
+                :percentage="dishesTotal > 0 ? (cat.count / dishesTotal * 100).toFixed(0) : 0" 
                 :stroke-width="6"
                 :color="cat.color"
                 :show-text="false"
@@ -335,13 +335,19 @@ const nutritionChallenges = ref([])
 
 // 菜品分类
 const dishCategories = ref([
-  { name: '主食类', count: 85, color: '#67c23a', icon: 'Bowl' },
-  { name: '汤品类', count: 100, color: '#e6a23c', icon: 'Coffee' },
-  { name: '素菜类', count: 150, color: '#409eff', icon: 'Apple' },
-  { name: '半荤类', count: 55, color: '#909399', icon: 'Dish' },
-  { name: '荤菜类', count: 180, color: '#f56c6c', icon: 'Chicken' },
-  { name: '员工套餐', count: 25, color: '#b37feb', icon: 'Box' }
+  { name: '主食类', count: 0, color: '#67c23a', icon: 'Bowl' },
+  { name: '汤品类', count: 0, color: '#e6a23c', icon: 'Coffee' },
+  { name: '素菜类', count: 0, color: '#409eff', icon: 'Apple' },
+  { name: '半荤类', count: 0, color: '#909399', icon: 'Dish' },
+  { name: '荤菜类', count: 0, color: '#f56c6c', icon: 'Chicken' },
+  { name: '员工餐套餐', count: 0, color: '#b37feb', icon: 'Box' }
 ])
+
+// 菜品总数
+const dishesTotal = ref(0)
+
+// 食材数量（使用 store 中的数据）
+const ingredientsCount = ref(0)
 
 // 功能特性
 const features = [
@@ -397,6 +403,33 @@ const fetchNutritionChallenges = async () => {
   }
 }
 
+// 获取菜品分类数据
+const fetchDishCategories = async () => {
+  try {
+    const response = await fetch('/api/dishes/stats')
+    const data = await response.json()
+    if (data.success) {
+      const stats = data.data
+      dishesTotal.value = stats.total || 0
+      
+      // 更新分类数量
+      const categoryMap = {}
+      if (stats.categories) {
+        stats.categories.forEach(cat => {
+          categoryMap[cat.name] = cat.count
+        })
+      }
+      
+      dishCategories.value = dishCategories.value.map(cat => ({
+        ...cat,
+        count: categoryMap[cat.name] || 0
+      }))
+    }
+  } catch (error) {
+    console.error('获取菜品数据失败:', error)
+  }
+}
+
 // 辅助函数
 const getDiseaseColor = (index) => {
   const colors = ['#f56c6c', '#e6a23c', '#409eff', '#67c23a', '#909399']
@@ -419,6 +452,7 @@ onMounted(() => {
   appStore.fetchStats()
   fetchHealthSummary()
   fetchNutritionChallenges()
+  fetchDishCategories()
 })
 </script>
 

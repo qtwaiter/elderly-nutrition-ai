@@ -24,20 +24,29 @@
     <!-- 操作栏 -->
     <el-card class="操作栏">
       <el-row :gutter="15" align="middle">
-        <el-col :span="6">
+        <el-col :span="5">
           <el-select v-model="selectedCategory" placeholder="全部分类" clearable @change="handleFilter">
             <el-option label="全部分类" value="" />
             <el-option v-for="cat in categories" :key="cat.id" :label="cat.name" :value="cat.id" />
           </el-select>
         </el-col>
-        <el-col :span="6">
+        <el-col :span="5">
           <el-input v-model="searchKeyword" placeholder="搜索食材名称" clearable @input="handleSearch">
             <template #prefix>
               <el-icon><Search /></el-icon>
             </template>
           </el-input>
         </el-col>
-        <el-col :span="12" style="text-align: right">
+        <el-col :span="14" style="text-align: right">
+          <el-button @click="handleExport" :loading="exportLoading">
+            <el-icon><Download /></el-icon> 导出
+          </el-button>
+          <el-button @click="handleBackup" :loading="backupLoading">
+            <el-icon><FolderAdd /></el-icon> 备份
+          </el-button>
+          <el-button @click="showRestoreDialog">
+            <el-icon><FolderOpened /></el-icon> 恢复
+          </el-button>
           <el-button type="primary" @click="showAddDialog">
             <el-icon><Plus /></el-icon> 添加食材
           </el-button>
@@ -134,13 +143,36 @@
         </el-button>
       </template>
     </el-dialog>
+
+    <!-- 恢复对话框 -->
+    <el-dialog v-model="restoreDialogVisible" title="从备份恢复" width="500px">
+      <el-table :data="backupList" v-loading="backupLoading" max-height="300">
+        <el-table-column prop="filename" label="备份文件" min-width="200" />
+        <el-table-column prop="created_time" label="创建时间" width="160" />
+        <el-table-column prop="size" label="大小" width="80">
+          <template #default="{ row }">
+            {{ (row.size / 1024).toFixed(1) }}KB
+          </template>
+        </el-table-column>
+        <el-table-column label="操作" width="80">
+          <template #default="{ row }">
+            <el-button type="primary" link size="small" @click="handleRestore(row.filename)">
+              恢复
+            </el-button>
+          </template>
+        </el-table-column>
+      </el-table>
+      <template #footer>
+        <el-button @click="restoreDialogVisible = false">关闭</el-button>
+      </template>
+    </el-dialog>
   </div>
 </template>
 
 <script setup>
 import { ref, reactive, computed, onMounted } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { Search, Plus } from '@element-plus/icons-vue'
+import { Search, Plus, Download, FolderAdd, FolderOpened } from '@element-plus/icons-vue'
 import axios from 'axios'
 
 const API_BASE = '/api'
@@ -152,6 +184,9 @@ const allTags = ref([])
 const stats = ref({ total: 0, categories: [] })
 const loading = ref(false)
 const submitLoading = ref(false)
+const exportLoading = ref(false)
+const backupLoading = ref(false)
+const backupList = ref([])
 
 // 查询条件
 const selectedCategory = ref('')
@@ -164,6 +199,7 @@ const total = ref(0)
 const dialogVisible = ref(false)
 const isEdit = ref(false)
 const formRef = ref(null)
+const restoreDialogVisible = ref(false)
 const form = reactive({
   name: '',
   category: '',
@@ -356,6 +392,83 @@ const handleDelete = async (row) => {
   } catch (err) {
     if (err !== 'cancel') {
       ElMessage.error('删除失败')
+    }
+  }
+}
+
+// 导出数据
+const handleExport = async () => {
+  try {
+    exportLoading.value = true
+    const res = await axios.get(`${API_BASE}/ingredients/export`)
+    if (res.data.success) {
+      const data = res.data.data
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+      const url = URL.createObjectURL(blob)
+      const link = document.createElement('a')
+      link.href = url
+      link.download = `ingredients_export_${new Date().toISOString().slice(0, 10)}.json`
+      link.click()
+      URL.revokeObjectURL(url)
+      ElMessage.success(`导出成功，共 ${data.total_count} 条食材数据`)
+    }
+  } catch (err) {
+    ElMessage.error('导出失败')
+  } finally {
+    exportLoading.value = false
+  }
+}
+
+// 备份数据
+const handleBackup = async () => {
+  try {
+    backupLoading.value = true
+    const res = await axios.post(`${API_BASE}/ingredients/backup`)
+    if (res.data.success) {
+      ElMessage.success(`备份成功: ${res.data.data.backup_file}`)
+    }
+  } catch (err) {
+    ElMessage.error('备份失败')
+  } finally {
+    backupLoading.value = false
+  }
+}
+
+// 显示恢复对话框
+const showRestoreDialog = async () => {
+  restoreDialogVisible.value = true
+  try {
+    backupLoading.value = true
+    const res = await axios.get(`${API_BASE}/ingredients/backups`)
+    if (res.data.success) {
+      backupList.value = res.data.data.backups || []
+    }
+  } catch (err) {
+    ElMessage.error('获取备份列表失败')
+  } finally {
+    backupLoading.value = false
+  }
+}
+
+// 恢复数据
+const handleRestore = async (filename) => {
+  try {
+    await ElMessageBox.confirm(
+      `确定要从备份 "${filename}" 恢复吗？当前数据将自动备份。`,
+      '确认恢复',
+      { type: 'warning' }
+    )
+    
+    const res = await axios.post(`${API_BASE}/ingredients/restore?file_path=${encodeURIComponent(filename)}`)
+    if (res.data.success) {
+      ElMessage.success(res.data.message)
+      restoreDialogVisible.value = false
+      fetchIngredients()
+      fetchStats()
+    }
+  } catch (err) {
+    if (err !== 'cancel') {
+      ElMessage.error('恢复失败')
     }
   }
 }
