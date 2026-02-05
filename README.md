@@ -4,6 +4,14 @@
 
 ## 功能特点
 
+- **用户认证系统**：完整的注册、登录、登出功能
+  - 支持用户名/密码认证
+  - 首个注册用户自动成为管理员
+  - JWT Token 认证（7天有效期）
+  - 密码强度验证
+  - 登录失败锁定（5次失败后锁定）
+  - 用户状态管理（正常/锁定/禁用）
+  - 角色权限管理（管理员/营养师/厨师/普通用户）
 - **多格式支持**：支持 Excel、Word、Markdown、文本文件上传
 - **智能分析**：基于大模型自动识别营养风险（高钠、高脂、高糖等）
 - **个性化建议**：根据265位老人健康数据（66.8%高血压、31.3%糖尿病等）提供针对性建议
@@ -249,7 +257,32 @@ elderly-nutrition-ai/
 
 ### API端点
 
-健康数据管理API：
+#### 认证API (Auth)
+| 方法 | 端点 | 描述 |
+|------|------|------|
+| POST | `/api/auth/register` | 用户注册 |
+| POST | `/api/auth/login` | 用户登录 (OAuth2表单格式) |
+| POST | `/api/auth/login-json` | 用户登录 (JSON格式) |
+| POST | `/api/auth/logout` | 登出 |
+| GET | `/api/auth/me` | 获取当前用户信息 |
+| PUT | `/api/auth/me` | 更新当前用户资料 |
+| POST | `/api/auth/change-password` | 修改密码 |
+| GET | `/api/auth/check` | 检查登录状态 |
+
+#### 用户管理API (Users)
+| 方法 | 端点 | 描述 |
+|------|------|------|
+| GET | `/api/users` | 获取用户列表 |
+| GET | `/api/users/roles` | 获取所有角色定义 |
+| GET | `/api/users/statuses` | 获取所有状态定义 |
+| POST | `/api/users` | 创建用户 (管理员) |
+| GET | `/api/users/{user_id}` | 获取单个用户详情 |
+| PUT | `/api/users/{user_id}` | 更新用户信息 |
+| DELETE | `/api/users/{user_id}` | 删除用户 |
+| POST | `/api/users/{user_id}/reset-password` | 重置用户密码 |
+| POST | `/api/users/{user_id}/unlock` | 解锁用户 |
+
+#### 健康数据管理API
 - `GET /api/health-data/` - 获取完整健康数据
 - `GET /api/health-data/summary` - 获取摘要信息
 - `PUT /api/health-data/` - 更新健康数据（支持基本统计、性别分布、年龄分布）
@@ -257,6 +290,40 @@ elderly-nutrition-ai/
 - `POST /api/health-data/diseases/add` - 添加慢性病
 - `DELETE /api/health-data/diseases/{name}` - 删除慢性病
 - `PUT /api/health-data/guidelines` - 更新膳食指南
+
+#### 食材管理API (Ingredients)
+| 方法 | 端点 | 描述 |
+|------|------|------|
+| GET | `/api/ingredients` | 获取食材列表（分页、筛选、搜索） |
+| GET | `/api/ingredients/all` | 获取所有食材 |
+| GET | `/api/ingredients/{name}` | 获取单个食材详情 |
+| GET | `/api/ingredients/categories` | 获取所有分类 |
+| GET | `/api/ingredients/tags` | 获取所有标签 |
+| GET | `/api/ingredients/stats` | 获取统计信息 |
+| POST | `/api/ingredients` | 创建新食材 |
+| PUT | `/api/ingredients/{name}` | 更新食材 |
+| DELETE | `/api/ingredients/{name}` | 删除食材 |
+| POST | `/api/ingredients/import` | 批量导入食材 |
+| GET | `/api/ingredients/export` | 导出食材数据（JSON格式） |
+| GET | `/api/ingredients/backups` | 获取备份列表 |
+| POST | `/api/ingredients/backup` | 创建备份 |
+| POST | `/api/ingredients/restore?file_path=xxx` | 从备份恢复 |
+
+#### 菜品管理API (Dishes)
+| 方法 | 端点 | 描述 |
+|------|------|------|
+| GET | `/api/dishes` | 获取菜品列表（分页、筛选、搜索） |
+| GET | `/api/dishes/{name}` | 获取单个菜品详情 |
+| GET | `/api/dishes/categories` | 获取所有分类 |
+| GET | `/api/dishes/tags` | 获取所有标签 |
+| GET | `/api/dishes/stats` | 获取统计信息 |
+| POST | `/api/dishes` | 创建新菜品 |
+| PUT | `/api/dishes/{name}` | 更新菜品 |
+| DELETE | `/api/dishes/{name}` | 删除菜品 |
+| GET | `/api/dishes/export` | 导出菜品数据（JSON格式） |
+| GET | `/api/dishes/backups` | 获取备份列表 |
+| POST | `/api/dishes/backup` | 创建备份 |
+| POST | `/api/dishes/restore?file_path=xxx` | 从备份恢复 |
 
 ## 常见问题
 
